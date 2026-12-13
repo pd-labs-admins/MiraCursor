@@ -3,9 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>appVersion</key>
-	<string>0.0.25</string>
+	<string>0.0.26</string>
 	<key>createdAt</key>
-	<date>2026-12-12T09:04:25Z</date>
+	<date>2026-12-13T11:42:46Z</date>
 	<key>cursorImages</key>
 	<dict/>
 	<key>format</key>
@@ -127,10 +127,12 @@
 		<key>capture.thumbnailSize</key>
 		<real>240</real>
 		<key>capture.toolbarPosition</key>
-		<string>bottom</string>
+		<string>bottomRight</string>
 		<key>capture.toolbarSize</key>
 		<string>medium</string>
 		<key>captureShortcut.activeWindow</key>
+		<string></string>
+		<key>captureShortcut.stopAudioRecording</key>
 		<string></string>
 		<key>captureShortcut.stopRecording</key>
 		<string></string>
@@ -372,6 +374,8 @@
 		<true/>
 		<key>highlight.color</key>
 		<string>#FFCC00</string>
+		<key>highlight.ctrlWheelChangesRadius</key>
+		<true/>
 		<key>highlight.opacity</key>
 		<real>0.40000000000000002</real>
 		<key>highlight.radius</key>
@@ -64008,6 +64012,8 @@
 		<string>none</string>
 		<key>spotlight.color</key>
 		<string>#000000</string>
+		<key>spotlight.ctrlWheelChangesRadius</key>
+		<true/>
 		<key>spotlight.dimOpacity</key>
 		<real>0.59999999999999998</real>
 		<key>spotlight.radius</key>
@@ -64020,6 +64026,8 @@
 		<string>#000000</string>
 		<key>toolPalette.enabled</key>
 		<false/>
+		<key>toolPalette.itemBackgroundColors</key>
+		<dict/>
 		<key>toolPalette.showsShortcuts</key>
 		<true/>
 		<key>toolPalette.slots</key>
@@ -64206,6 +64214,8 @@
 		</array>
 		<key>zoom.clickAction</key>
 		<string>none</string>
+		<key>zoom.ctrlWheelChangesFactor</key>
+		<true/>
 		<key>zoom.factor</key>
 		<real>2</real>
 		<key>zoom.leftClickAction</key>
@@ -64213,7 +64223,7 @@
 		<key>zoom.leftFlipsPosition</key>
 		<false/>
 		<key>zoom.leftZoomInFactor</key>
-		<real>4</real>
+		<real>3</real>
 		<key>zoom.leftZoomInSize</key>
 		<real>600</real>
 		<key>zoom.lensShowsCrosshair</key>
@@ -64227,7 +64237,7 @@
 		<key>zoom.rightFlipsPosition</key>
 		<false/>
 		<key>zoom.rightZoomInFactor</key>
-		<real>4</real>
+		<real>3</real>
 		<key>zoom.rightZoomInSize</key>
 		<real>500</real>
 		<key>zoom.shape</key>
