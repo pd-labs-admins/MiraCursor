@@ -2,8 +2,8 @@
   "Format": "MiraCursor.settings",
   "FormatVersion": 1,
   "Platform": "Windows",
-  "AppVersion": "0.0.26",
-  "CreatedAt": "2026-12-13T20:43:09.7396826+09:00",
+  "AppVersion": "0.0.27",
+  "CreatedAt": "2026-12-15T07:36:21.9625322+09:00",
   "Settings": {
     "DisplayLanguage": "system",
     "TriggerBindings": [
@@ -50,17 +50,6 @@
         "Mode": "Spotlight",
         "Style": "LongPress",
         "RegularKeyCode": 83
-      },
-      {
-        "Key": "None",
-        "Mode": "TextRecognition",
-        "Style": "Momentary"
-      },
-      {
-        "Key": "LeftAlt",
-        "Mode": "TextRecognition",
-        "Style": "LongPress",
-        "RegularKeyCode": 87
       },
       {
         "Key": "None",
@@ -202,9 +191,8 @@
     "PenFadeDuration": 0.5,
     "CaptureModeTarget": "ClickedWindow",
     "CaptureEndsAfterCapture": true,
-    "CaptureShowsTargetInfo": false,
+    "CaptureShowsTargetInfo": true,
     "CaptureToolbarPosition": "BottomRight",
-    "CaptureToolbarSize": "Medium",
     "ZoomShowsClickActions": true,
     "ZoomLensShowsCrosshair": false,
     "EditorConfirmsClose": false,
