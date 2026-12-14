@@ -3,9 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>appVersion</key>
-	<string>0.0.26</string>
+	<string>0.0.27</string>
 	<key>createdAt</key>
-	<date>2026-12-13T11:42:46Z</date>
+	<date>2026-12-14T22:38:09Z</date>
 	<key>cursorImages</key>
 	<dict/>
 	<key>format</key>
@@ -101,7 +101,7 @@
 		<key>capture.showsCursorIcon</key>
 		<true/>
 		<key>capture.showsTargetInfo</key>
-		<false/>
+		<true/>
 		<key>capture.sound</key>
 		<true/>
 		<key>capture.textBlur.enabled</key>
@@ -128,8 +128,6 @@
 		<real>240</real>
 		<key>capture.toolbarPosition</key>
 		<string>bottomRight</string>
-		<key>capture.toolbarSize</key>
-		<string>medium</string>
 		<key>captureShortcut.activeWindow</key>
 		<string></string>
 		<key>captureShortcut.stopAudioRecording</key>
@@ -64137,26 +64135,6 @@
 				<string>spotlight</string>
 				<key>regularKeyCode</key>
 				<string>1</string>
-				<key>style</key>
-				<string>longPress</string>
-			</dict>
-			<dict>
-				<key>key</key>
-				<string>none</string>
-				<key>mode</key>
-				<string>textRecognition</string>
-				<key>regularKeyCode</key>
-				<string></string>
-				<key>style</key>
-				<string>momentary</string>
-			</dict>
-			<dict>
-				<key>key</key>
-				<string>leftOption</string>
-				<key>mode</key>
-				<string>textRecognition</string>
-				<key>regularKeyCode</key>
-				<string>13</string>
 				<key>style</key>
 				<string>longPress</string>
 			</dict>
