@@ -2,8 +2,8 @@
   "Format": "MiraCursor.settings",
   "FormatVersion": 1,
   "Platform": "Windows",
-  "AppVersion": "0.0.27",
-  "CreatedAt": "2026-12-15T07:36:21.9625322+09:00",
+  "AppVersion": "0.0.28",
+  "CreatedAt": "2026-12-16T08:38:27.690144+09:00",
   "Settings": {
     "DisplayLanguage": "system",
     "TriggerBindings": [
@@ -286,6 +286,7 @@
     "TextExcludePatterns": "",
     "PenCaptureDelay": 0,
     "PenCaptureDestination": "Directory",
+    "WarnOnUnsavedClose": false,
     "PenCaptureFormat": "Png",
     "MicLevelSizes": {
       "Claude": 100,

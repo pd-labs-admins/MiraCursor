@@ -3,9 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>appVersion</key>
-	<string>0.0.27</string>
+	<string>0.0.28</string>
 	<key>createdAt</key>
-	<date>2026-12-14T22:38:09Z</date>
+	<date>2026-12-15T23:38:33Z</date>
 	<key>cursorImages</key>
 	<dict/>
 	<key>format</key>
@@ -676,6 +676,8 @@
 		<false/>
 		<key>pen.width</key>
 		<real>8</real>
+		<key>save.warnOnUnsavedClose</key>
+		<false/>
 		<key>snippets.infoWindow.enabled</key>
 		<true/>
 		<key>snippets.infoWindow.font</key>
