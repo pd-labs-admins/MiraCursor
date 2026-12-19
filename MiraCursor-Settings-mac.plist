@@ -3,9 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>appVersion</key>
-	<string>0.0.28</string>
+	<string>0.0.29</string>
 	<key>createdAt</key>
-	<date>2026-12-15T23:38:33Z</date>
+	<date>2026-12-19T10:50:23Z</date>
 	<key>cursorImages</key>
 	<dict/>
 	<key>format</key>
@@ -126,6 +126,8 @@
 		<string>bottomRight</string>
 		<key>capture.thumbnailSize</key>
 		<real>240</real>
+		<key>capture.toolbarMonitor</key>
+		<integer>1</integer>
 		<key>capture.toolbarPosition</key>
 		<string>bottomRight</string>
 		<key>captureShortcut.activeWindow</key>
@@ -584,14 +586,26 @@
 		<string></string>
 		<key>openShortcut.toolPalette</key>
 		<string></string>
+		<key>paint.arrowStyle</key>
+		<integer>0</integer>
+		<key>paint.cornerStyle</key>
+		<integer>0</integer>
+		<key>paint.fillEnabled</key>
+		<false/>
 		<key>paint.leftColor</key>
 		<string>#FF3B30</string>
 		<key>paint.lineWidth</key>
 		<integer>4</integer>
+		<key>paint.mosaicStyle</key>
+		<integer>0</integer>
 		<key>paint.outlineEnabled</key>
 		<true/>
 		<key>paint.rightColor</key>
 		<string>#007AFF</string>
+		<key>paint.textAutoFit</key>
+		<false/>
+		<key>paint.textBackgroundStyle</key>
+		<integer>0</integer>
 		<key>pen.capture.delay</key>
 		<real>0.0</real>
 		<key>pen.capture.destination</key>
@@ -602,6 +616,8 @@
 		<false/>
 		<key>pen.capture.sound</key>
 		<true/>
+		<key>pen.capture.thumbnailMonitor</key>
+		<integer>1</integer>
 		<key>pen.capture.thumbnailPosition</key>
 		<string>bottomRight</string>
 		<key>pen.cursorSize</key>
@@ -632,6 +648,8 @@
 		<real>0.59999999999999998</real>
 		<key>pen.propertiesEnabled</key>
 		<true/>
+		<key>pen.propertiesMonitor</key>
+		<integer>1</integer>
 		<key>pen.propertiesPosition</key>
 		<string>bottomRight</string>
 		<key>pen.propertiesToggleKey</key>
