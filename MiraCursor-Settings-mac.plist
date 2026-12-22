@@ -3,9 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>appVersion</key>
-	<string>0.0.29</string>
+	<string>0.0.30</string>
 	<key>createdAt</key>
-	<date>2026-12-19T10:50:23Z</date>
+	<date>2026-12-21T23:49:37Z</date>
 	<key>cursorImages</key>
 	<dict/>
 	<key>format</key>
@@ -56,14 +56,14 @@
 		<string>stable</string>
 		<key>capture.backgroundColor</key>
 		<string>#14AFD0</string>
+		<key>capture.continuous</key>
+		<false/>
 		<key>capture.cursorSize</key>
 		<real>48</real>
 		<key>capture.delay</key>
 		<real>0.0</real>
 		<key>capture.destination</key>
 		<string>imageEditor</string>
-		<key>capture.endsAfterCapture</key>
-		<true/>
 		<key>capture.hidesDesktopIcons</key>
 		<false/>
 		<key>capture.hidesWallpaper</key>
@@ -468,6 +468,8 @@
 		<false/>
 		<key>micLevel.mic.enabled</key>
 		<false/>
+		<key>micLevel.outlook.businessDaysOnly</key>
+		<true/>
 		<key>micLevel.outlook.displayDays</key>
 		<integer>1</integer>
 		<key>micLevel.outlook.enabled</key>
@@ -602,8 +604,6 @@
 		<true/>
 		<key>paint.rightColor</key>
 		<string>#007AFF</string>
-		<key>paint.textAutoFit</key>
-		<false/>
 		<key>paint.textBackgroundStyle</key>
 		<integer>0</integer>
 		<key>pen.capture.delay</key>
