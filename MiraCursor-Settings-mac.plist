@@ -3,9 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>appVersion</key>
-	<string>0.0.30</string>
+	<string>0.0.31</string>
 	<key>createdAt</key>
-	<date>2026-12-21T23:49:37Z</date>
+	<date>2026-12-24T09:07:28Z</date>
 	<key>cursorImages</key>
 	<dict/>
 	<key>format</key>
@@ -52,6 +52,16 @@
 		<real>80</real>
 		<key>alarm.startShortcut</key>
 		<string></string>
+		<key>archive.excludeOSFiles</key>
+		<true/>
+		<key>archive.excludeTemporaryFiles</key>
+		<true/>
+		<key>archive.format</key>
+		<string>.zip (ZipCrypt)</string>
+		<key>archive.moveOriginalsToTrash</key>
+		<false/>
+		<key>archive.passwordEnabled</key>
+		<false/>
 		<key>autoUpdateMode</key>
 		<string>stable</string>
 		<key>capture.backgroundColor</key>
@@ -576,6 +586,8 @@
 		<string>square</string>
 		<key>mouseCursor.zoomSize</key>
 		<real>160</real>
+		<key>openShortcut.archive</key>
+		<string></string>
 		<key>openShortcut.audio</key>
 		<string></string>
 		<key>openShortcut.directory</key>
@@ -602,8 +614,6 @@
 		<integer>0</integer>
 		<key>paint.outlineEnabled</key>
 		<true/>
-		<key>paint.rightColor</key>
-		<string>#007AFF</string>
 		<key>paint.textBackgroundStyle</key>
 		<integer>0</integer>
 		<key>pen.capture.delay</key>

@@ -2,8 +2,8 @@
   "Format": "MiraCursor.settings",
   "FormatVersion": 1,
   "Platform": "Windows",
-  "AppVersion": "0.0.30",
-  "CreatedAt": "2026-12-22T08:49:29.427622+09:00",
+  "AppVersion": "0.0.31",
+  "CreatedAt": "2026-12-24T18:04:26.0156215+09:00",
   "Settings": {
     "DisplayLanguage": "system",
     "TriggerBindings": [
@@ -85,6 +85,12 @@
     "EditorOpenShortcut": 262224,
     "ResizerOpenShortcut": 0,
     "MovieOpenShortcut": 0,
+    "ArchiveFormat": ".zip (ZipCrypt)",
+    "ArchivePasswordEnabled": false,
+    "ArchiveMoveOriginalsToTrash": false,
+    "ArchiveExcludeOSFiles": true,
+    "ArchiveExcludeTemporaryFiles": true,
+    "ArchiveOpenShortcut": 0,
     "AudioOpenShortcut": 0,
     "SettingsShortcut": 0,
     "ToolPaletteShortcut": 0,
@@ -217,7 +223,9 @@
     "EditorPanelSide": "Left",
     "EditorToolInfoPlacement": "None",
     "EditorToolInfoButtons": false,
-    "EditorCollapsedPanes": [],
+    "EditorCollapsedPanes": [
+      "lists"
+    ],
     "ClipboardHistoryEnabled": false,
     "ClipboardViewerEnabled": false,
     "ClipboardViewerDuration": 5,
@@ -278,7 +286,6 @@
     "EditorSelectionPattern": "DiagonalGrid",
     "EditorSelectionColor": "#007AFF",
     "PaintLeftColor": "#FF3B30",
-    "PaintRightColor": "#007AFF",
     "PaintLineWidth": 4,
     "PaintArrowStyle": 0,
     "PaintMosaicStyle": 0,
